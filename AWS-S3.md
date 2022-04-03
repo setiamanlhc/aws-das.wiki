@@ -3,6 +3,8 @@
 Install awscli by using pip command ``python3 -m pip install awscli``
 
 Check if the installation is success by running ``aws --version``
+To list s3 bucket run ``aws s3 ls``
+
 
 Reference form 
 
